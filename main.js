@@ -27,3 +27,5 @@ for (let y = 0; y < map.length; y++) {
     for (let x = 0; x < row.length; x++) {
         let tile = row[x];
         console.log("x=" + x + ", y=" + y + " on " + tile);
+    }
+}
