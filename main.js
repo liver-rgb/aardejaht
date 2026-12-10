@@ -27,5 +27,9 @@ for (let y = 0; y < map.length; y++) {
     for (let x = 0; x < row.length; x++) {
         let tile = row[x];
         console.log("x=" + x + ", y=" + y + " on " + tile);
-    }
-}
+    }}      
+const board = document.getElementById("board");
+const cell = document.createElement("div");
+cell.classList.add("cell");
+board.appendChild(cell);
+    
